@@ -1,0 +1,43 @@
+/* selector {
+            property1: value1;
+            property2: value2;
+        } */
+/* Element Selector */
+h2 {
+    color: rgb(237, 37, 15);
+}
+
+/* Class  Selector */
+.header {
+    color: rgb(232, 8, 232);
+    font-weight: 800;
+    font-size: 40px;
+}
+
+.mid {
+    color: rgb(6, 79, 189);
+    font-weight: 700;
+    font-size: 30px;
+}
+
+.footer {
+    color: rgb(8, 146, 8);
+    font-weight: 800;
+    font-size: 20px;
+    margin: 0px;
+    padding: 0px;
+    border: 4px solid black;
+}
+
+#box-model {
+    margin: 15px 20px 13px 21px;
+    padding: 20px;
+}
+
+
+/* id selector */
+#first-head {
+    color: rgb(232, 8, 232);
+    font-weight: 800;
+    font-size: 40px;
+}
